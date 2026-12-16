@@ -64,26 +64,6 @@ LifeSync features a modern, clean, and student-friendly interface.
 - **LocalStorage** – Local data persistence.
 - **Vercel** – Web application deployment.
 
-## 🚀 Getting Started
-
-You can run LifeSync locally on your computer.
-
-1. Clone the repository:
-
-   ```bash
-   git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-   ```
-
-2. Open the project folder:
-
-   ```bash
-   cd YOUR-REPOSITORY
-   ```
-
-3. Open `index.html` in your browser.
-
-No additional package installation or build process is required for the standalone HTML version.
-
 ## 🌐 Live Deployment
 
 LifeSync is deployed using Vercel.
